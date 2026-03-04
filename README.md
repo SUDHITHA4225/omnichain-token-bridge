@@ -283,7 +283,7 @@ Local blockchain node
 Node.js service that processes cross-chain events and stores state in SQLite.
 
 ---
-### Concluison
+### Conclusion
 
 This project demonstrates how a cross-chain asset bridge can be implemented using smart contracts and an off-chain relayer. It highlights important concepts such as secure token transfers, replay protection, governance-based emergency control, and reliable relayer recovery. The Docker-based setup allows the entire system to run locally, making it useful for learning and experimenting with cross-chain infrastructure.
 
